@@ -76,12 +76,9 @@ Visualisations included:
 
 # How to Access the Project
 
-1. Clone or download this repository.
-2. Open the 'PowerBI' folder.
-3. Download 'Book_Analytics_Reader_Insights.pbix'.
-4. Open the file using Microsoft Power BI Desktop.
-5. If prompted, reconnect the original dataset source.
-6. Explore both dashboard pages and their interactive filters.
+1. Open the repository.
+2. Download Book_Analytics_Reader_Insights.pbix from the main page.
+3. Open it using Power BI Desktop.
 
 # Dataset Information
 
