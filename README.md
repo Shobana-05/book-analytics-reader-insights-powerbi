@@ -38,7 +38,7 @@ Visualisations included:
 - Distribution of Reader Ratings.
 - Rating Category filter.
 
-Dashboard 1: https://github.com/Shobana-05/book-analytics-reader-insights-powerbi/blob/main/Screenshots/Book%20Analytics%20Reader%20Insights%20Dashboard.png
+![Book Analytics Reader Insights Dashboard](Screenshots/Book%20Analytics%20Reader%20Insights%20Dashboard.png)
 
 ## Dashboard 2 – Book & Author Insights
 
@@ -52,7 +52,7 @@ Visualisations included:
 - Author Count by Rating Category.
 - Decade and Rating Category filters.
 
-Dashboard 2: https://github.com/Shobana-05/book-analytics-reader-insights-powerbi/blob/main/Screenshots/Book%20and%20Author%20Insight%20Dashboard.png
+![Book and Author Insight Dashboard](Screenshots/Book%20and%20Author%20Insight%20Dashboard.png)
 
 # Key Findings
 
