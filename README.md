@@ -52,7 +52,7 @@ Visualisations included:
 - Author Count by Rating Category.
 - Decade and Rating Category filters.
 
-Dashboard 2: 
+Dashboard 2: https://github.com/Shobana-05/book-analytics-reader-insights-powerbi/blob/main/Screenshots/Book%20and%20Author%20Insight%20Dashboard.png
 
 # Key Findings
 
